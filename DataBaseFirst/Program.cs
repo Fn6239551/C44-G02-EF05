@@ -19,6 +19,8 @@ namespace DataBaseFirst
             //    Console.WriteLine(product.ProductName);
             //}
             #endregion
+
+
             #region Update Statement
             //var rowsAffected = dbContext.Database.ExecuteSqlRaw("UPDATE Products SET ProductName = 'Tea' WHERE ProductID = 1");
             //int productId = 1;
